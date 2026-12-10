@@ -1,20 +1,20 @@
 {
-  "name": "bluestock-villageapi-backend",
+  "name": "bluestock-villageapi-frontend",
   "version": "1.0.0",
-  "description": "REST API for Nifty 100 mutual fund analytics and India village-level address hierarchy",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
-  },
+  "private": true,
   "dependencies": {
-    "express": "^4.19.2",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "jsonwebtoken": "^9.0.2",
-    "pg": "^8.12.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1",
+    "react-router-dom": "^6.26.0"
   },
-  "devDependencies": {
-    "nodemon": "^3.1.4"
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "eslintConfig": { "extends": ["react-app"] },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
   }
 }
